@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Arizonia&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background: url("https://images.unsplash.com/photo-1585864502222-3e113a43a9a3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTM4fHxib29rJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500") 
+              no-repeat center center fixed;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+
+
+@keyframes softBeige {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.diary-book {
+  width: 400px;
+  min-height: 550px;
+  background: url("https://plus.unsplash.com/premium_photo-1667668224582-84f16f7dedd0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dmludGFnZSUyMHdhbGxwYXBlcnxlbnwwfDF8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500")
+              no-repeat center/cover;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(228, 141, 107, 0.15);
+  text-align: center;
+  position: relative;
+}
+
+
+
+
+.diary-title {
+  font-family: 'Arizonia', cursive;
+  font-size: 64px;
+  color: #4b1204;
+  text-align: center;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+
+
+
+.add-entry {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-family: 'Arizonia', cursive;
+  font-size: 14px;
+  color: #4b3b2a;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.date-mood-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.mood-row button {
+  font-size: 20px;
+  margin-left: 5px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.content-section {
+  position: relative;
+  margin-top: 10px;
+}
+
+.mood-emoji {
+  position: absolute;
+  top: -25px;
+  left: 0;
+  font-size: 24px;
+  transition: all 0.3s ease;
+}
+
+.diary-content {
+  width: 100%;
+  min-height: 150px;
+  font-family: 'Times New Roman', serif;
+  font-size: 16px;
+  padding: 10px;
+}
+
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.save-btn {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.back-btn {
+  background-color: transparent;
+  border: 1px solid #999;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.entries-section {
+  margin-top: 20px;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.entry-item {
+  border-bottom: 1px solid #ddd;
+  padding: 5px;
+  margin-bottom: 5px;
+}
+
+.entry-mood {
+  font-size: 20px;
+  margin-right: 5px;
+}
